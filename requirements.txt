@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+google-api-python-client
+python-dotenv
+tqdm
+requests
+colorama
